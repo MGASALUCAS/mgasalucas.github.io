@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mgasalucas.github.io/sitemap.xml
