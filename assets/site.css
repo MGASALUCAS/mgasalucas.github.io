@@ -135,3 +135,18 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .hero .eyebrow{color:#d9d6cc}
 .nav:not(.solid){background:linear-gradient(180deg,rgba(10,10,11,.7),rgba(10,10,11,0))}
 .nav:not(.solid) ul a,.nav:not(.solid) .lang{text-shadow:0 1px 8px rgba(0,0,0,.6)}
+
+/* story: photo essay */
+.story-sec{border-top:1px solid var(--line)}
+.chapters{display:grid;gap:clamp(56px,8vw,110px)}
+.chapter{display:grid;grid-template-columns:1.35fr 1fr;gap:clamp(28px,4vw,64px);align-items:center}
+.chapter:nth-child(even){grid-template-columns:1fr 1.35fr}
+.chapter:nth-child(even) figure{order:2}
+.chapter figure{border-radius:20px;overflow:hidden;aspect-ratio:3/2;background:var(--bg2)}
+.chapter figure img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s}
+.chapter:hover figure img{transform:scale(1.03)}
+.chapter .num{font:800 14px/1 var(--display);color:var(--accent);letter-spacing:.14em}
+.chapter h3{font:800 clamp(28px,3.4vw,46px)/1.05 var(--display);text-transform:uppercase;letter-spacing:-.01em;margin:14px 0 18px}
+.chapter p{color:#cfccc5;font-size:clamp(16px,1.3vw,18px);margin-bottom:14px}
+.chapter .where{color:var(--mute);font-size:13px;letter-spacing:.08em;text-transform:uppercase;margin-top:18px}
+@media(max-width:900px){.chapter,.chapter:nth-child(even){grid-template-columns:1fr}.chapter:nth-child(even) figure{order:0}}
